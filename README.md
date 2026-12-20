@@ -1,14 +1,14 @@
 # UK Fashion Return Fees & Christmas/Boxing Day Deadlines (2026)
 
-Public domain (CC0-1.0) dataset of 20 UK fashion retailer return fees, free in-store options, and extended 2026–2027 holiday return windows verified December 20, 2026 from official help pages.
+Public domain (CC0-1.0) dataset of 20 UK fashion retailer return fees, free in-store options, and extended 2026–2027 holiday return windows verified December 20, 2026 from official help pages (ASOS and Oh Polly updated December 21, 2026).
 
 **Interactive calculator:** [UK Clothing Return Fee Calculator](https://borrowanything.app/uk/tools/return-fee-calculator) (or test how any outfit looks on your own photo before paying return postage with [Borrow Anything](https://borrowanything.app/get?c=seo-uk-gh-retfee) — free on iPhone and Android).
 
 | Retailer | Postal/Drop-Off Fee | In-Store | Window | Holiday Deadline | Notes |
 |---|---:|---|---:|---|---|
 | [Reformation (UK)](https://www.thereformation.com/en-gb/faq/returns-and-exchanges.html) | £6.00 | Free in-store | 30d | Standard 30d | £6.00 deducted on UK postal returns. Final sale items excluded. |
-| [Oh Polly (UK)](https://www.ohpolly.com/pages/returns) | £3.95 | Online only | 14d | BF/CM Nov 19–Dec 1: credit/exchange only | 14-day refund/exchange window from delivery; 28 days for store credit. |
-| [ASOS (UK Guest / >70% Return Rate)](https://www.asos.com/customer-care/returns-refunds/) | £3.95 | Online only | 28d | Standard 28d (extended orders through Jan 18, 2027) | Guest orders pay £3.95. Accounts with >70% historical return rate pay £3.95 if returning >£40. |
+| [Oh Polly (UK)](https://www.ohpolly.com/pages/return-policy?country=gb) | £3.95 | Online only | 14d | BF/CM Nov 19–Dec 1, 2026: credit/exchange only | Within 7d of delivery: free on 1st UK order if keeping 1+ item (excl. self-post); 2nd+ free for credit/exchange. £3.95 after 7d or for cash refund. 14d refund/exchange, 28d store credit (10% bonus within 14d, cap £25). |
+| [ASOS (UK Guest / 70%+ Return Rate)](https://www.asos.com/customer-care/returns-refunds/what-is-your-fair-use-policy/) | £3.95 | Online only | 28d | Nov 16–Dec 18, 2026 orders until Jan 18, 2027 (else 28d) | Guest orders pay £3.95. Non-Premier accounts with 70%+ return rate and 3+ orders (12 mo) may pay £3.95 per parcel unless keeping >£40; 80%+ and 5+ orders adds a £3.95 handling fee. |
 | [Bershka (UK, after 15d / home pickup)](https://www.bershka.com/gb/) | £3.95 | Free in-store | 30d | Standard 30d | £3.95 applies for home collection or drop-off returns after the first 15 days. |
 | [COS (UK)](https://www.cos.com/en-gb/customer-service/returns.html) | £3.00 | Free in-store | 28d | Standard 28d | £3.00 postal return fee deducted from UK refunds. |
 | [H&M (UK)](https://www2.hm.com/en_gb/customer-service/returns.html) | £2.99 | Free in-store (excl. partner brands) | 30d | Sale/designer items 14d | £2.99 per brand deducted from UK drop-off/postal refunds (not old £1.99 rate). |

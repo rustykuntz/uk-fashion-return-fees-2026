@@ -21,25 +21,25 @@
     "in_store_return": "Online only",
     "refund_type": "Original payment (14d) or store credit (28d)",
     "window_days": 14,
-    "holiday_deadline": "BF/CM Nov 19–Dec 1: credit/exchange only",
-    "fee_waiver": "Free on 1st UK order; free for store credit/exchange (+10% bonus)",
-    "note": "14-day refund/exchange window from delivery; 28 days for store credit.",
-    "source_url": "https://www.ohpolly.com/pages/returns",
-    "verified_date": "2026-12-20"
+    "holiday_deadline": "BF/CM Nov 19–Dec 1, 2026: credit/exchange only",
+    "fee_waiver": "Within 7d of delivery: free on 1st UK order if keeping 1+ item; 2nd+ free for credit/exchange. £3.95 after 7d or for cash refund.",
+    "note": "14-day cash refund/exchange window from delivery (28d store credit; 10% credit bonus within 14d, capped £25). Self-post excluded from 1st-order free return.",
+    "source_url": "https://www.ohpolly.com/pages/return-policy?country=gb",
+    "verified_date": "2026-12-21"
   },
   {
-    "brand": "ASOS (UK Guest / >70% Return Rate)",
+    "brand": "ASOS (UK Guest / 70%+ Return Rate)",
     "category": "Multi-Brand Fashion",
     "mail_fee_gbp": 3.95,
     "per_item_fee_gbp": 0.0,
     "in_store_return": "Online only",
     "refund_type": "Original payment",
     "window_days": 28,
-    "holiday_deadline": "Standard 28d (extended orders through Jan 18, 2027)",
-    "fee_waiver": "Free for standard UK accounts keeping £40+ or <=70% return rate",
-    "note": "Guest orders pay £3.95. Accounts with >70% historical return rate pay £3.95 if returning >£40.",
-    "source_url": "https://www.asos.com/customer-care/returns-refunds/",
-    "verified_date": "2026-12-20"
+    "holiday_deadline": "Nov 16–Dec 18, 2026 orders until Jan 18, 2027 (else 28d)",
+    "fee_waiver": "Return fee waived if keeping >£40, or <70% return rate / <3 orders (12 mo)",
+    "note": "Guest orders pay £3.95. Non-Premier accounts with 70%+ return rate and 3+ orders (12 mo) may pay £3.95 per parcel unless keeping >£40; 80%+ and 5+ orders adds a £3.95 handling fee.",
+    "source_url": "https://www.asos.com/customer-care/returns-refunds/what-is-your-fair-use-policy/",
+    "verified_date": "2026-12-21"
   },
   {
     "brand": "Bershka (UK, after 15d / home pickup)",
