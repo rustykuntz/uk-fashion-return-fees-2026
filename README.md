@@ -23,6 +23,6 @@ Public domain (CC0-1.0) dataset of 20 UK fashion retailer return fees, free in-s
 | [Stradivarius (UK)](https://www.stradivarius.com/gb/) | £1.95 | Free in-store | 30d | Standard 30d | £1.95 collection-point return fee deducted from refund. |
 | [Mango (UK)](https://shop.mango.com/gb/en/help/returns) | £0.00 | Free in-store & drop-off | 30d | Standard 30d from dispatch | Home courier collection costs £1.95; drop-off and in-store are free. |
 | [Marks & Spencer (UK)](https://www.marksandspencer.com/help-and-support/returns-and-refunds) | £0.00 | Free in-store & post | 28d | Standard 28d (100-day policy ended Aug 16, 2026) | Standard £3.99 delivery refunded only if returning entire order within 14d. |
-| [John Lewis (UK)](https://www.johnlewis.com/customer-services/information-about-returning-an-item) | £0.00 | Free in-store, Waitrose & post | 35d | 35-day standard window | No postal return fee on eligible online clothing orders. |
+| [John Lewis (UK)](https://www.johnlewis.com/customer-services/returns/how-to-return-your-item) | £0.00 | Free in-store, Waitrose & post | 30d | 30-day standard window | No postal return fee on eligible online clothing orders. |
 | [Depop (UK)](https://www.depop.com/help/hc/en-gb/articles/360001791127) | Final sale (fit) | None | 0d | N/A | Fit and changed-mind orders are final sale; official option is Repop. |
 | [Vinted (UK)](https://www.vinted.co.uk/help/465) | Final sale (fit) | None | 0d | N/A | Private sellers do not have to accept fit returns. |

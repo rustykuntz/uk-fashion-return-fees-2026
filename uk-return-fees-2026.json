@@ -9,7 +9,7 @@
     "window_days": 30,
     "holiday_deadline": "Standard 30d",
     "fee_waiver": "Free in-store; FWB members keeping 1+ item",
-    "note": "£6.00 deducted on UK postal returns. Final sale items excluded.",
+    "note": "\u00a36.00 deducted on UK postal returns. Final sale items excluded.",
     "source_url": "https://www.thereformation.com/en-gb/faq/returns-and-exchanges.html",
     "verified_date": "2026-12-20"
   },
@@ -21,9 +21,9 @@
     "in_store_return": "Online only",
     "refund_type": "Original payment (14d) or store credit (28d)",
     "window_days": 14,
-    "holiday_deadline": "BF/CM Nov 19–Dec 1, 2026: credit/exchange only",
-    "fee_waiver": "Within 7d of delivery: free on 1st UK order if keeping 1+ item; 2nd+ free for credit/exchange. £3.95 after 7d or for cash refund.",
-    "note": "14-day cash refund/exchange window from delivery (28d store credit; 10% credit bonus within 14d, capped £25). Self-post excluded from 1st-order free return.",
+    "holiday_deadline": "BF/CM Nov 19\u2013Dec 1, 2026: credit/exchange only",
+    "fee_waiver": "Within 7d of delivery: free on 1st UK order if keeping 1+ item; 2nd+ free for credit/exchange. \u00a33.95 after 7d or for cash refund.",
+    "note": "14-day cash refund/exchange window from delivery (28d store credit; 10% credit bonus within 14d, capped \u00a325). Self-post excluded from 1st-order free return.",
     "source_url": "https://www.ohpolly.com/pages/return-policy?country=gb",
     "verified_date": "2026-12-21"
   },
@@ -35,9 +35,9 @@
     "in_store_return": "Online only",
     "refund_type": "Original payment",
     "window_days": 28,
-    "holiday_deadline": "Nov 16–Dec 18, 2026 orders until Jan 18, 2027 (else 28d)",
-    "fee_waiver": "Return fee waived if keeping >£40, or <70% return rate / <3 orders (12 mo)",
-    "note": "Guest orders pay £3.95. Non-Premier accounts with 70%+ return rate and 3+ orders (12 mo) may pay £3.95 per parcel unless keeping >£40; 80%+ and 5+ orders adds a £3.95 handling fee.",
+    "holiday_deadline": "Nov 16\u2013Dec 18, 2026 orders until Jan 18, 2027 (else 28d)",
+    "fee_waiver": "Return fee waived if keeping >\u00a340, or <70% return rate / <3 orders (12 mo)",
+    "note": "Guest orders pay \u00a33.95. Non-Premier accounts with 70%+ return rate and 3+ orders (12 mo) may pay \u00a33.95 per parcel unless keeping >\u00a340; 80%+ and 5+ orders adds a \u00a33.95 handling fee.",
     "source_url": "https://www.asos.com/customer-care/returns-refunds/what-is-your-fair-use-policy/",
     "verified_date": "2026-12-21"
   },
@@ -50,8 +50,8 @@
     "refund_type": "Original payment",
     "window_days": 30,
     "holiday_deadline": "Standard 30d",
-    "fee_waiver": "Free in-store; 1st drop-off within 14–15 days free",
-    "note": "£3.95 applies for home collection or drop-off returns after the first 15 days.",
+    "fee_waiver": "Free in-store; 1st drop-off within 14\u201315 days free",
+    "note": "\u00a33.95 applies for home collection or drop-off returns after the first 15 days.",
     "source_url": "https://www.bershka.com/gb/",
     "verified_date": "2026-12-20"
   },
@@ -65,7 +65,7 @@
     "window_days": 28,
     "holiday_deadline": "Standard 28d",
     "fee_waiver": "Free in-store returns",
-    "note": "£3.00 postal return fee deducted from UK refunds.",
+    "note": "\u00a33.00 postal return fee deducted from UK refunds.",
     "source_url": "https://www.cos.com/en-gb/customer-service/returns.html",
     "verified_date": "2026-12-20"
   },
@@ -79,7 +79,7 @@
     "window_days": 30,
     "holiday_deadline": "Sale/designer items 14d",
     "fee_waiver": "Free in-store returns",
-    "note": "£2.99 per brand deducted from UK drop-off/postal refunds (not old £1.99 rate).",
+    "note": "\u00a32.99 per brand deducted from UK drop-off/postal refunds (not old \u00a31.99 rate).",
     "source_url": "https://www2.hm.com/en_gb/customer-service/returns.html",
     "verified_date": "2026-12-20"
   },
@@ -93,7 +93,7 @@
     "window_days": 30,
     "holiday_deadline": "Standard 30d from dispatch",
     "fee_waiver": "Free in any UK Zara store",
-    "note": "£2.95 deducted per drop-off return request (not old £1.95 rate).",
+    "note": "\u00a32.95 deducted per drop-off return request (not old \u00a31.95 rate).",
     "source_url": "https://www.zara.com/uk/en/help-center/HowToReturn",
     "verified_date": "2026-12-20"
   },
@@ -107,7 +107,7 @@
     "window_days": 28,
     "holiday_deadline": "Standard 28d",
     "fee_waiver": "Free in UK River Island stores",
-    "note": "£2.95 processing charge per postal return deducted from refund.",
+    "note": "\u00a32.95 processing charge per postal return deducted from refund.",
     "source_url": "https://www.riverisland.com/how-can-we-help/returns",
     "verified_date": "2026-12-20"
   },
@@ -121,7 +121,7 @@
     "window_days": 28,
     "holiday_deadline": "Standard 28d",
     "fee_waiver": "Free in UK New Look stores",
-    "note": "Updated from £1.99 to £2.95 for Evri ParcelShop/Locker and InPost drop-offs.",
+    "note": "Updated from \u00a31.99 to \u00a32.95 for Evri ParcelShop/Locker and InPost drop-offs.",
     "source_url": "https://help-uk.newlook.com/hc/en-gb",
     "verified_date": "2026-12-20"
   },
@@ -135,7 +135,7 @@
     "window_days": 30,
     "holiday_deadline": "Standard 30d",
     "fee_waiver": "Faulty/incorrect orders only",
-    "note": "£2.95 deducted per return label/QR code.",
+    "note": "\u00a32.95 deducted per return label/QR code.",
     "source_url": "https://faq-uk.uniqlo.com/",
     "verified_date": "2026-12-20"
   },
@@ -149,7 +149,7 @@
     "window_days": 28,
     "holiday_deadline": "Standard 28d",
     "fee_waiver": "Free in Next UK stores",
-    "note": "£2.50 charge per Evri collection or postal return.",
+    "note": "\u00a32.50 charge per Evri collection or postal return.",
     "source_url": "https://zendesk.next.co.uk/hc/en-gb/articles/4407488442129-How-can-I-return-my-items",
     "verified_date": "2026-12-20"
   },
@@ -163,7 +163,7 @@
     "window_days": 35,
     "holiday_deadline": "Standard policy",
     "fee_waiver": "1st return per order is free",
-    "note": "Bundle items into one return request; 2nd+ return per order deducts £2.50.",
+    "note": "Bundle items into one return request; 2nd+ return per order deducts \u00a32.50.",
     "source_url": "https://www.shein.co.uk/Return-Policy-a-281.html",
     "verified_date": "2026-12-20"
   },
@@ -177,7 +177,7 @@
     "window_days": 21,
     "holiday_deadline": "Orders from Oct 29, 2026 until Jan 5, 2027",
     "fee_waiver": "Boohoo Premier: 1 free return per order",
-    "note": "£1.99 per parcel deducted. Standard window is 21 days from receipt.",
+    "note": "\u00a31.99 per parcel deducted. Standard window is 21 days from receipt.",
     "source_url": "https://www.boohoo.com/pages/informational/returns",
     "verified_date": "2026-12-20"
   },
@@ -191,7 +191,7 @@
     "window_days": 21,
     "holiday_deadline": "Orders from Oct 29, 2026 until Jan 5, 2027",
     "fee_waiver": "PLT Royalty: 1 free return per order",
-    "note": "£1.99 per parcel (concession one-off £1.99). Window shortened to 21d since May 8, 2026.",
+    "note": "\u00a31.99 per parcel (concession one-off \u00a31.99). Window shortened to 21d since May 8, 2026.",
     "source_url": "https://www.prettylittlething.com/pages/informational/returns",
     "verified_date": "2026-12-20"
   },
@@ -205,7 +205,7 @@
     "window_days": 30,
     "holiday_deadline": "Standard 30d",
     "fee_waiver": "Free in UK Stradivarius stores",
-    "note": "£1.95 collection-point return fee deducted from refund.",
+    "note": "\u00a31.95 collection-point return fee deducted from refund.",
     "source_url": "https://www.stradivarius.com/gb/",
     "verified_date": "2026-12-20"
   },
@@ -219,7 +219,7 @@
     "window_days": 30,
     "holiday_deadline": "Standard 30d from dispatch",
     "fee_waiver": "Free via store, Post Office or drop-off point",
-    "note": "Home courier collection costs £1.95; drop-off and in-store are free.",
+    "note": "Home courier collection costs \u00a31.95; drop-off and in-store are free.",
     "source_url": "https://shop.mango.com/gb/en/help/returns",
     "verified_date": "2026-12-20"
   },
@@ -233,7 +233,7 @@
     "window_days": 28,
     "holiday_deadline": "Standard 28d (100-day policy ended Aug 16, 2026)",
     "fee_waiver": "Always free postal and store returns",
-    "note": "Standard £3.99 delivery refunded only if returning entire order within 14d.",
+    "note": "Standard \u00a33.99 delivery refunded only if returning entire order within 14d.",
     "source_url": "https://www.marksandspencer.com/help-and-support/returns-and-refunds",
     "verified_date": "2026-12-20"
   },
@@ -244,12 +244,12 @@
     "per_item_fee_gbp": 0.0,
     "in_store_return": "Free in-store, Waitrose & post",
     "refund_type": "Original payment",
-    "window_days": 35,
-    "holiday_deadline": "35-day standard window",
+    "window_days": 30,
+    "holiday_deadline": "30-day standard window",
     "fee_waiver": "Free via portal drop-off (Royal Mail/Evri) or stores",
     "note": "No postal return fee on eligible online clothing orders.",
-    "source_url": "https://www.johnlewis.com/customer-services/information-about-returning-an-item",
-    "verified_date": "2026-12-20"
+    "source_url": "https://www.johnlewis.com/customer-services/returns/how-to-return-your-item",
+    "verified_date": "2026-12-23"
   },
   {
     "brand": "Depop (UK)",
